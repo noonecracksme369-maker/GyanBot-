@@ -1,1 +1,247 @@
-
+{
+  "accuracy": 0.7029702970297029,
+  "train_size": 301,
+  "test_size": 101,
+  "dataset_size": 402,
+  "intent_count": 11,
+  "language_note": "English, Hindi and Gujarati examples; language identification is heuristic",
+  "classification_report": {
+    "admission": {
+      "precision": 0.5,
+      "recall": 0.3333333333333333,
+      "f1-score": 0.4,
+      "support": 9.0
+    },
+    "assignments": {
+      "precision": 1.0,
+      "recall": 0.5555555555555556,
+      "f1-score": 0.7142857142857143,
+      "support": 9.0
+    },
+    "attendance": {
+      "precision": 0.9,
+      "recall": 1.0,
+      "f1-score": 0.9473684210526315,
+      "support": 9.0
+    },
+    "contact_support": {
+      "precision": 0.6,
+      "recall": 0.6666666666666666,
+      "f1-score": 0.631578947368421,
+      "support": 9.0
+    },
+    "course_info": {
+      "precision": 0.8888888888888888,
+      "recall": 0.8888888888888888,
+      "f1-score": 0.8888888888888888,
+      "support": 9.0
+    },
+    "exams": {
+      "precision": 0.4666666666666667,
+      "recall": 0.7777777777777778,
+      "f1-score": 0.5833333333333334,
+      "support": 9.0
+    },
+    "fees": {
+      "precision": 0.9230769230769231,
+      "recall": 1.0,
+      "f1-score": 0.96,
+      "support": 12.0
+    },
+    "greeting": {
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1-score": 0.6666666666666666,
+      "support": 8.0
+    },
+    "learning_support": {
+      "precision": 0.5,
+      "recall": 0.6666666666666666,
+      "f1-score": 0.5714285714285714,
+      "support": 9.0
+    },
+    "out_of_scope": {
+      "precision": 0.5454545454545454,
+      "recall": 0.6666666666666666,
+      "f1-score": 0.6,
+      "support": 9.0
+    },
+    "timetable": {
+      "precision": 0.8333333333333334,
+      "recall": 0.5555555555555556,
+      "f1-score": 0.6666666666666666,
+      "support": 9.0
+    },
+    "accuracy": 0.7029702970297029,
+    "macro avg": {
+      "precision": 0.7415836688563963,
+      "recall": 0.6919191919191919,
+      "f1-score": 0.6936561099718994,
+      "support": 101.0
+    },
+    "weighted avg": {
+      "precision": 0.7444159800595445,
+      "recall": 0.7029702970297029,
+      "f1-score": 0.7018345368371424,
+      "support": 101.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      3,
+      0,
+      0,
+      1,
+      1,
+      2,
+      0,
+      0,
+      0,
+      2,
+      0
+    ],
+    [
+      2,
+      5,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      9,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      6,
+      0,
+      1,
+      0,
+      0,
+      2,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      8,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      7,
+      0,
+      0,
+      1,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      12,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      4,
+      0,
+      2,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      3,
+      0,
+      0,
+      0,
+      0,
+      6,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      2,
+      6,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      1,
+      5
+    ]
+  ],
+  "labels": [
+    "admission",
+    "assignments",
+    "attendance",
+    "contact_support",
+    "course_info",
+    "exams",
+    "fees",
+    "greeting",
+    "learning_support",
+    "out_of_scope",
+    "timetable"
+  ]
+}
