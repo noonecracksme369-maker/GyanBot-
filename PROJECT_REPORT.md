@@ -1,0 +1,94 @@
+# GyanBot — Project 01: Intelligent Student Support Chatbot
+
+## 1. Project overview
+GyanBot is a multilingual student-support chatbot prototype for Unitedworld Institute of Technology (UIT), Karnavati University. It classifies a student's question into a prepared intent and returns a response from a controlled FAQ knowledge base. It demonstrates the workflow specified in Project 01 of the GYANSIFY AI Practical Projects brochure.
+
+## 2. Aim
+To develop an AI-powered chatbot that answers common student questions about courses, schedules, admissions and learning support, and clearly handles questions it cannot confidently answer.
+
+## 3. Objectives mapped to Project 01
+- Collect and organise a student FAQ dataset with example questions and intent labels.
+- Normalize and prepare text using NLP preprocessing.
+- Create labelled intent categories and train/test a supervised ML classifier.
+- Map predicted intents to prepared responses and implement a fallback.
+- Build a user-facing chat interface with functional navigation.
+- Test varied questions, inspect model performance, and document limitations and future improvements.
+
+## 4. System design and technologies
+- Python and Pandas for dataset preparation.
+- scikit-learn TF-IDF word and character n-gram feature extraction.
+- Logistic Regression for supervised intent classification.
+- FastAPI for `/api/chat`, `/api/health` and `/api/metrics` endpoints.
+- HTML, CSS and JavaScript for the responsive frontend.
+- Vercel Python runtime for deployment.
+
+The chatbot is an ML intent classifier with prepared responses. Gemini is not required for the ML path, so the deployed app does not need a Gemini API key or a paid Vercel plan to run this prototype.
+
+## 5. Dataset and intent design
+Dataset: `data/faq_intents.csv`.
+
+- Total labelled examples: **402**.
+- Intent classes: **11** (10 student-support intents plus `out_of_scope`).
+- Student-support intents: greeting, course_info, timetable, admission, fees, exams, attendance, learning_support, assignments and contact_support.
+- Additional `out_of_scope` class: examples of unrelated questions used to strengthen fallback behaviour.
+- Language coverage: English, Hindi and Gujarati examples.
+
+The dataset is a curated educational prototype, not a collection of real student records. Do not add identifiable student information. Expand it with consented, anonymized examples before operational use.
+
+## 6. Text preprocessing and feature extraction
+The runtime applies Unicode NFKC normalization, lowercases text and collapses repeated whitespace. The training pipeline combines:
+- Word TF-IDF features with unigram and bigram terms.
+- Character TF-IDF features with character n-grams, which help capture spelling variation and multilingual text patterns.
+
+No English-only stop-word removal is applied, so Hindi and Gujarati tokens are not removed by an English stop-word list. Language selection for the prepared response is detected using Unicode script ranges (Gujarati and Devanagari); this is a lightweight heuristic, not a full language-identification model.
+
+## 7. Model building
+A scikit-learn Pipeline combines a FeatureUnion of word and character TF-IDF vectorizers with Logistic Regression (`class_weight="balanced"`, `max_iter=2500`, `C=2.0`). Training uses a stratified 75/25 train/test split with `random_state=42`. The model is saved as `models/intent_classifier.joblib` and metrics as `models/evaluation.json`.
+
+At inference, the model returns class probabilities. A high-similarity nearest-example check helps recognise near-exact multilingual examples that the probability model may under-score. Low-confidence and `out_of_scope` questions receive a fallback rather than a fabricated answer. The similarity and confidence values are heuristic and are not calibrated probabilities.
+
+## 8. Knowledge base and institutional accuracy
+Prepared responses are stored in `data/responses.json`. UIT programme guidance links to the official UIT page; admission guidance links to the official application portal; contact guidance links to the official university contact page. Timetables, current fees, scholarship amounts, exam dates, attendance rules and deadlines are not guessed or invented. Students are directed to official university channels for these changing or student-specific details.
+
+Official reference pages used when preparing the current institutional content:
+- UIT: https://karnavatiuniversity.edu.in/uit/
+- Admissions: https://karnavatiuniversity.edu.in/apply/
+- Contact: https://karnavatiuniversity.edu.in/contact-us/
+
+## 9. Interface and functional sidebar
+The frontend contains functional navigation pages: Chat Assistant, Programmes, Admissions, Student FAQs, ML Model Lab, and Contact & Help. FAQ chips submit sample questions to the chatbot. The ML Model Lab fetches live evaluation metadata from `/api/metrics`.
+
+## 10. Evaluation
+The reproducible held-out evaluation generated by `python train_model.py` for the included dataset:
+
+| Metric | Result |
+|---|---:|
+| Dataset size | 402 examples |
+| Intent classes | 11 |
+| Training records | 301 |
+| Test records | 101 |
+| Accuracy | **70.30%** |
+
+See `models/evaluation.json` for per-class precision, recall, F1-score and the confusion matrix. The test set is small and curated. Accuracy is a baseline measurement, not evidence of production-grade performance. Use additional representative questions and a separate test set for a stronger evaluation.
+
+## 11. Testing
+Run `pytest -q` to test the health endpoint, homepage, English intent classification, Hindi and Gujarati examples, out-of-scope fallback, and evaluation endpoint. Also manually test paraphrases, misspellings, mobile layout, and the official links.
+
+## 12. Limitations
+- This is a supervised intent-classification chatbot, not a generative LLM.
+- The curated dataset is relatively small; accuracy can change as examples are added.
+- Gujarati/Hindi language detection uses script heuristics and may not handle code-switching perfectly.
+- The nearest-example and confidence thresholds are heuristic and not calibrated.
+- There is no login, personal student-record access, live timetable, fee ledger, exam-result feed, or persistent chat history.
+- Official content can change; links and published policies must be checked periodically.
+
+## 13. Future improvements
+- Collect more consented and anonymized real student questions.
+- Use stratified cross-validation, per-intent error analysis and confidence calibration.
+- Add an admin-approved FAQ update workflow and feedback capture.
+- Integrate authorized student systems only after authentication and privacy review.
+- Add robust language identification and more Gujarati/Hindi training examples.
+- Monitor false positives and false negatives after deployment.
+
+## 14. Conclusion
+GyanBot demonstrates the complete Project 01 pipeline: FAQ dataset setup, NLP text preparation, supervised intent classification, response mapping, fallback handling, interface design, testing and evaluation. The current version adds multilingual examples, a functional sidebar and a Vercel-compatible FastAPI deployment layout while retaining the original academic ML workflow.
