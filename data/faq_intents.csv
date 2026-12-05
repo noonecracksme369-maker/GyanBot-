@@ -1,0 +1,403 @@
+text,intent
+hello,greeting
+hi there,greeting
+good morning,greeting
+good afternoon,greeting
+hey chatbot,greeting
+good evening,greeting
+hello assistant,greeting
+hi how are you,greeting
+hey,greeting
+is anyone there,greeting
+what courses are available,course_info
+tell me about the courses offered,course_info
+show me the course list,course_info
+which programs can I study,course_info
+what subjects are in the program,course_info
+give me course details,course_info
+what is the duration of the course,course_info
+tell me about the curriculum,course_info
+which degree programs do you offer,course_info
+I need information about a course,course_info
+where can I find my timetable,timetable
+what is my class schedule,timetable
+when are classes held,timetable
+show me the lecture schedule,timetable
+what time does my class start,timetable
+how do I check the academic calendar,timetable
+tell me the class timings,timetable
+when is the next lecture,timetable
+where is the semester schedule posted,timetable
+I want to know my timetable,timetable
+how do I apply for admission,admission
+what is the admission process,admission
+tell me the eligibility criteria,admission
+when do applications open,admission
+which documents are needed for admission,admission
+how can I enroll,admission
+where is the admission form,admission
+what are the entry requirements,admission
+how do I submit my application,admission
+I need admission information,admission
+how much are the tuition fees,fees
+where can I see the fee structure,fees
+how do I pay my fees,fees
+what payment methods are accepted,fees
+when is the fee payment deadline,fees
+can I get a fee receipt,fees
+tell me about scholarships,fees
+is there a refund policy,fees
+where do I check outstanding dues,fees
+I have a question about fees,fees
+when are the exams,exams
+where is the exam timetable,exams
+how can I download my hall ticket,exams
+what is the exam registration process,exams
+tell me the examination rules,exams
+when will results be announced,exams
+how do I apply for rechecking,exams
+what should I bring to the exam,exams
+where can I see my marks,exams
+I need exam information,exams
+what is the attendance requirement,attendance
+how can I check my attendance,attendance
+where is my attendance record,attendance
+what happens if my attendance is low,attendance
+how do I report an attendance error,attendance
+is attendance compulsory,attendance
+how many classes can I miss,attendance
+who should I contact about attendance,attendance
+tell me the attendance policy,attendance
+I have an attendance question,attendance
+I need help with my studies,learning_support
+where can I get academic support,learning_support
+how do I contact a tutor,learning_support
+I am struggling with a subject,learning_support
+are there study resources available,learning_support
+where can I find lecture notes,learning_support
+can someone explain a topic,learning_support
+how do I book a mentoring session,learning_support
+where can I get library help,learning_support
+I need help understanding my coursework,learning_support
+when is my assignment due,assignments
+where do I submit assignments,assignments
+how do I upload my coursework,assignments
+what is the assignment format,assignments
+can I get an extension,assignments
+where can I see assignment instructions,assignments
+how do I check my submission status,assignments
+who can help with an assignment,assignments
+what happens if I submit late,assignments
+I have a question about coursework submission,assignments
+how can I contact the college,contact_support
+who do I contact for help,contact_support
+where is the student support office,contact_support
+give me the helpdesk details,contact_support
+how do I raise a student query,contact_support
+I want to speak to an administrator,contact_support
+where can I submit a complaint,contact_support
+how do I contact my department,contact_support
+who can answer my question,contact_support
+I need to reach student services,contact_support
+hey there assistant,greeting
+hello student help bot,greeting
+good day,greeting
+can you help me,greeting
+hi gyanbot,greeting
+start a conversation,greeting
+hello there,greeting
+I need some help please,greeting
+hey are you available,greeting
+good morning assistant,greeting
+do you have information on study programmes,course_info
+what can I major in,course_info
+list the academic programmes,course_info
+I want to compare two courses,course_info
+where is the course handbook,course_info
+what will I learn in this programme,course_info
+are course descriptions available,course_info
+which department runs this course,course_info
+tell me the subjects for my degree,course_info
+I want to know about the syllabus,course_info
+what are the timings for lectures this week,timetable
+where does the college publish schedules,timetable
+is there a timetable for my semester,timetable
+when do morning classes begin,timetable
+how can I find a class room schedule,timetable
+has the lecture timing changed,timetable
+where can I view the academic calendar,timetable
+I missed the timetable announcement,timetable
+what is today's class schedule,timetable
+when is our next class,timetable
+what is the procedure to join this college,admission
+where do I apply as a new student,admission
+what qualifications do I need to enroll,admission
+is the admission form online,admission
+what certificates should I submit,admission
+how do I know if I am eligible,admission
+where can I find application dates,admission
+can you guide me through enrollment,admission
+what is the process for first year admission,admission
+how do I check my application,admission
+where is the college tuition information,fees
+what is the last date to pay tuition,fees
+how can I pay my semester fees online,fees
+where can I ask about a scholarship,fees
+I need details of the payment schedule,fees
+how do I get proof of fee payment,fees
+are instalments available,fees
+who handles student fee queries,fees
+how can I check my fee balance,fees
+where can I read the refund terms,fees
+when does the examination period begin,exams
+how do I find the date sheet,exams
+where can I get my admit card,exams
+how can I see my semester result,exams
+what is the process for exam form filling,exams
+where are examination notices published,exams
+how do I request a marks review,exams
+what are the rules during an exam,exams
+when will the result be available,exams
+I need help with exam registration,exams
+how many attendance points do I have,attendance
+where is the online attendance portal,attendance
+what percentage attendance is required,attendance
+my attendance is incorrect who can fix it,attendance
+how do I view attendance for each subject,attendance
+what is the minimum class attendance,attendance
+can I check my attendance online,attendance
+what is the rule for shortage of attendance,attendance
+who manages attendance records,attendance
+I want to know my attendance percentage,attendance
+is there a learning centre for students,learning_support
+can I get extra help in mathematics,learning_support
+where can I find additional learning material,learning_support
+how do I arrange a meeting with a mentor,learning_support
+I need academic guidance,learning_support
+does the college offer tutoring,learning_support
+where can I get help with my lessons,learning_support
+how can I improve my study skills,learning_support
+who can explain difficult course topics,learning_support
+are there peer learning sessions,learning_support
+how do I turn in my project work,assignments
+what is the deadline for this coursework,assignments
+where is the online assignment portal,assignments
+can I submit my assignment through the LMS,assignments
+what file type should I upload,assignments
+my coursework upload failed what should I do,assignments
+how can I ask for more time on an assignment,assignments
+where do teachers post homework instructions,assignments
+how do I know if my work was submitted,assignments
+what is the late coursework rule,assignments
+where can I find student services,contact_support
+what is the official help contact,contact_support
+how do I reach the administration department,contact_support
+is there a student help desk,contact_support
+who should I email for student queries,contact_support
+where can I ask an administrative question,contact_support
+how do I get in touch with my faculty office,contact_support
+I need the college office contact information,contact_support
+where can I report a student issue,contact_support
+how can I speak to student affairs,contact_support
+नमस्ते,greeting
+हेलो ज्ञानबॉट,greeting
+आप कैसे हैं,greeting
+શુભ સવાર,greeting
+નમસ્તે,greeting
+હેલો જ્ઞાનબોટ,greeting
+કેમ છો,greeting
+હાય,greeting
+कौन से कोर्स उपलब्ध हैं,course_info
+मुझे कोर्स की जानकारी चाहिए,course_info
+कौन से प्रोग्राम पढ़ सकते हैं,course_info
+કયા કોર્સ ઉપલબ્ધ છે,course_info
+મને અભ્યાસક્રમ વિશે માહિતી આપો,course_info
+કયા પ્રોગ્રામ ઉપલબ્ધ છે,course_info
+BTech માં કઈ સ્પેશિયલાઇઝેશન છે,course_info
+बीटेक में कौन सी स्पेशलाइजेशन हैं,course_info
+मेरा टाइम टेबल कहाँ मिलेगा,timetable
+क्लास का समय क्या है,timetable
+आज की कक्षा कब है,timetable
+મારું ટાઈમટેબલ ક્યાં મળશે,timetable
+ક્લાસનો સમય શું છે,timetable
+આજનો લેક્ચર ક્યારે છે,timetable
+ક્લાસ શેડ્યૂલ બતાવો,timetable
+क्लास शेड्यूल दिखाओ,timetable
+प्रवेश के लिए आवेदन कैसे करें,admission
+एडमिशन की प्रक्रिया क्या है,admission
+कौन से दस्तावेज चाहिए,admission
+એડમિશન માટે કેવી રીતે અરજી કરવી,admission
+પ્રવેશ પ્રક્રિયા શું છે,admission
+કયા દસ્તાવેજો જરૂરી છે,admission
+એપ્લિકેશન ક્યાં ભરવી,admission
+आवेदन कहाँ करना है,admission
+फीस कितनी है,fees
+स्कॉलरशिप कैसे मिलेगी,fees
+फीस जमा करने की अंतिम तारीख क्या है,fees
+ફી કેટલી છે,fees
+સ્કોલરશિપ કેવી રીતે મળશે,fees
+ફી કેવી રીતે ભરવી,fees
+ફી ભરવાની છેલ્લી તારીખ શું છે,fees
+ફી સ્ટ્રક્ચર બતાવો,fees
+परीक्षा की तारीख कब है,exams
+रिजल्ट कहाँ देख सकते हैं,exams
+हॉल टिकट कैसे मिलेगा,exams
+પરીક્ષાની તારીખ ક્યારે છે,exams
+પરિણામ ક્યાં જોઈ શકું,exams
+હોલ ટિકિટ કેવી રીતે મળશે,exams
+એક્ઝામ શેડ્યૂલ બતાવો,exams
+પરીક્ષા માટે નોંધણી કેવી રીતે કરવી,exams
+उपस्थिति के नियम क्या हैं,attendance
+मेरी अटेंडेंस कैसे चेक करें,attendance
+न्यूनतम उपस्थिति कितनी चाहिए,attendance
+હાજરીના નિયમો શું છે,attendance
+મારી હાજરી કેવી રીતે તપાસું,attendance
+ઓછામાં ઓછી હાજરી કેટલી હોવી જોઈએ,attendance
+હાજરીમાં સુધારો કેવી રીતે કરવો,attendance
+અટેન્ડન્સ ક્યાં ચેક કરવી,attendance
+मुझे पढ़ाई में मदद चाहिए,learning_support
+ट्यूटर से कैसे संपर्क करें,learning_support
+लाइब्रेरी की सुविधा कहाँ है,learning_support
+મને અભ્યાસમાં મદદ જોઈએ,learning_support
+માર્ગદર્શકનો સંપર્ક કેવી રીતે કરવો,learning_support
+લાઇબ્રેરીની સુવિધા ક્યાં છે,learning_support
+સ્ટડી મટિરિયલ ક્યાં મળશે,learning_support
+શૈક્ષણિક સહાય કેવી રીતે મેળવવી,learning_support
+असाइनमेंट कहाँ जमा करना है,assignments
+असाइनमेंट की डेडलाइन क्या है,assignments
+मुझे सबमिशन में समस्या है,assignments
+અસાઇનમેન્ટ ક્યાં સબમિટ કરવું,assignments
+અસાઇનમેન્ટની છેલ્લી તારીખ શું છે,assignments
+સબમિશનમાં સમસ્યા છે,assignments
+અસાઇનમેન્ટ ફોર્મેટ શું છે,assignments
+LMS પર અસાઇનમેન્ટ કેવી રીતે અપલોડ કરું,assignments
+छात्र सहायता से कैसे संपर्क करें,contact_support
+मुझे ऑफिस का संपर्क चाहिए,contact_support
+किससे मदद मांगूं,contact_support
+વિદ્યાર્થી સહાયનો સંપર્ક કેવી રીતે કરવો,contact_support
+ઓફિસનો સંપર્ક નંબર આપો,contact_support
+મારે કોની મદદ લેવી,contact_support
+UIT નો સંપર્ક કેવી રીતે કરવો,contact_support
+સપોર્ટ ટીમને કેવી રીતે મળું,contact_support
+hello gyanbot,greeting
+good day assistant,greeting
+I need some help,greeting
+hey there gyanbot,greeting
+namaste gyanbot,greeting
+kem cho gyanbot,greeting
+list all academic programmes at UIT,course_info
+what degrees does UIT offer,course_info
+tell me about UIT courses,course_info
+which engineering branches can I choose,course_info
+is computer science available at UIT,course_info
+tell me about BCA and BSc IT,course_info
+UIT માં કયા અભ્યાસક્રમ છે,course_info
+UIT में कौन से डिग्री प्रोग्राम हैं,course_info
+where is the lecture timetable published,timetable
+how do I see my weekly class schedule,timetable
+where is the academic calendar available,timetable
+I need the semester timetable,timetable
+what is the schedule for lectures,timetable
+કોલેજનું સમયપત્રક ક્યાં છે,timetable
+सेमेस्टर का टाइमटेबल कहाँ मिलेगा,timetable
+મારા લેક્ચરનો સમય શું છે,timetable
+where is the UIT application form,admission
+what is the admission procedure at UIT,admission
+how can a new student enrol,admission
+what are the admission requirements,admission
+where can I check the application dates,admission
+UIT માં પ્રવેશ કેવી રીતે લેવો,admission
+UIT में दाखिले के लिए क्या करना होगा,admission
+પ્રવેશ માટે કઈ પ્રક્રિયા છે,admission
+where can I verify the official tuition fee,fees
+what is the fee payment process,fees
+where is the scholarship information published,fees
+how do I contact accounts for fee questions,fees
+is there an official fee circular,fees
+ફી અંગે સત્તાવાર માહિતી ક્યાં મળશે,fees
+कॉलेज की फीस की आधिकारिक जानकारी कहाँ है,fees
+સ્કોલરશિપની માહિતી ક્યાં મળશે,fees
+where is the examination timetable published,exams
+how can I check my semester result,exams
+where can I download my hall ticket,exams
+when will the exam schedule be announced,exams
+how do I contact the examination department,exams
+પરીક્ષાનું સમયપત્રક ક્યાં મળશે,exams
+सेमेस्टर का रिजल्ट कैसे देखें,exams
+હોલ ટિકિટ ક્યાંથી ડાઉનલોડ કરું,exams
+where can I view my attendance record,attendance
+what is the attendance policy,attendance
+where are attendance rules published,attendance
+how can I check my lecture attendance,attendance
+હાજરીનો રેકોર્ડ ક્યાં જોઈ શકું,attendance
+उपस्थिति रिकॉर्ड कैसे देखें,attendance
+હાજરીના નિયમો ક્યાં મળશે,attendance
+where can I get academic mentoring,learning_support
+who can help me understand a subject,learning_support
+how do I access study resources,learning_support
+where can I ask for tutoring,learning_support
+અભ્યાસ માટે માર્ગદર્શન ક્યાં મળશે,learning_support
+मुझे अकादमिक मेंटर से बात करनी है,learning_support
+મને ટ્યુશન સહાય જોઈએ,learning_support
+how do I upload my assignment online,assignments
+what should I do if LMS upload fails,assignments
+where can I find the assignment brief,assignments
+how do I ask for an assignment extension,assignments
+અસાઇનમેન્ટ સૂચનાઓ ક્યાં મળશે,assignments
+असाइनमेंट अपलोड नहीं हो रहा है,assignments
+LMS પર કામ કેવી રીતે સબમિટ કરવું,assignments
+how do I reach the UIT office,contact_support
+where can I find the official UIT phone number,contact_support
+who should I contact for student services,contact_support
+give me the university support contact,contact_support
+where is the university contact information,contact_support
+UIT કચેરીનો સંપર્ક કેવી રીતે કરવો,contact_support
+विश्वविद्यालय के सहायता कार्यालय से कैसे संपर्क करें,contact_support
+વિદ્યાર્થી સેવાઓ માટે કોને મળવું,contact_support
+what is the tuition fee for UIT,fees
+tell me the college fees,fees
+where is the fee structure,fees
+how much is the semester fee,fees
+what are the payment options for fees,fees
+how can I pay my university fees,fees
+when is the fee due,fees
+fee details for BTech,fees
+UIT ની સેમેસ્ટર ફી કેટલી છે,fees
+BTech ની ફી ક્યાં તપાસું,fees
+कॉलेज की सेमेस्टर फीस कितनी है,fees
+BTech की फीस कहाँ देखें,fees
+what is the weather today,out_of_scope
+will it rain tomorrow,out_of_scope
+give me a pasta recipe,out_of_scope
+who won the cricket match,out_of_scope
+tell me a joke,out_of_scope
+write a poem about mountains,out_of_scope
+what is the stock market doing,out_of_scope
+how do I repair a bicycle,out_of_scope
+recommend a movie,out_of_scope
+what is the capital of Japan,out_of_scope
+solve this unrelated physics puzzle,out_of_scope
+tell me celebrity news,out_of_scope
+આજે હવામાન કેવું છે,out_of_scope
+કાલે વરસાદ પડશે,out_of_scope
+મને પિઝાની રેસીપી આપો,out_of_scope
+આજની ક્રિકેટ મેચ કોણ જીત્યું,out_of_scope
+आज मौसम कैसा है,out_of_scope
+कल बारिश होगी क्या,out_of_scope
+मुझे खाना बनाने की रेसिपी दो,out_of_scope
+आज का क्रिकेट मैच किसने जीता,out_of_scope
+मुझे एक कविता सुनाओ,out_of_scope
+tell me about the weather,out_of_scope
+what is the weather like,out_of_scope
+can you forecast the weather,out_of_scope
+what is the latest football score,out_of_scope
+tell me about a movie,out_of_scope
+how do I cook rice,out_of_scope
+give me travel recommendations,out_of_scope
+what is happening in politics,out_of_scope
+explain cryptocurrency prices,out_of_scope
+tell me a bedtime story,out_of_scope
+આજનું હવામાન જણાવો,out_of_scope
+મને રેસીપી આપો,out_of_scope
+मौसम का हाल बताओ,out_of_scope
+मुझे फिल्म सुझाओ,out_of_scope

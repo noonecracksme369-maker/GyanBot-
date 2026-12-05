@@ -1,1 +1,57 @@
-
+{
+  "greeting": {
+    "en": "Hello! I'm GyanBot, the UIT student support assistant. Ask me about programmes, admissions, fees, exams, attendance, assignments or learning support.",
+    "hi": "नमस्ते! मैं GyanBot, UIT का छात्र सहायता सहायक हूँ। आप प्रोग्राम, प्रवेश, फीस, परीक्षा, उपस्थिति, असाइनमेंट या पढ़ाई में सहायता के बारे में पूछ सकते हैं।",
+    "gu": "નમસ્તે! હું GyanBot, UIT નો વિદ્યાર્થી સહાય સહાયક છું. તમે પ્રોગ્રામ, પ્રવેશ, ફી, પરીક્ષા, હાજરી, અસાઇનમેન્ટ અથવા અભ્યાસ સહાય વિશે પૂછી શકો છો."
+  },
+  "course_info": {
+    "en": "UIT's official website lists its current programmes, including B.Tech, B.Tech (Hons.), BCA (Hons.) and B.Sc IT (Hons.) pathways. Specialisations and availability can change; check the official UIT programme page for the current details.",
+    "hi": "UIT की आधिकारिक वेबसाइट पर B.Tech, B.Tech (Hons.), BCA (Hons.) और B.Sc IT (Hons.) जैसे कार्यक्रम सूचीबद्ध हैं। विशेषज्ञताएँ और उपलब्धता बदल सकती हैं; वर्तमान जानकारी के लिए आधिकारिक UIT पेज देखें।",
+    "gu": "UIT ની સત્તાવાર વેબસાઇટ પર B.Tech, B.Tech (Hons.), BCA (Hons.) અને B.Sc IT (Hons.) જેવા પ્રોગ્રામ દર્શાવ્યા છે. સ્પેશિયલાઇઝેશન અને ઉપલબ્ધતા બદલાઈ શકે છે; હાલની માહિતી માટે સત્તાવાર UIT પેજ જુઓ."
+  },
+  "timetable": {
+    "en": "I don't have access to live student timetables. Please check your official student portal, department notice or academic office for the latest schedule.",
+    "hi": "मेरे पास लाइव छात्र टाइमटेबल का एक्सेस नहीं है। नवीनतम शेड्यूल के लिए आधिकारिक छात्र पोर्टल, विभागीय नोटिस या अकादमिक कार्यालय देखें।",
+    "gu": "મારી પાસે લાઈવ વિદ્યાર્થી ટાઈમટેબલનો ઍક્સેસ નથી. તાજેતરના શેડ્યૂલ માટે સત્તાવાર વિદ્યાર્થી પોર્ટલ, વિભાગની સૂચના અથવા શૈક્ષણિક કચેરીનો સંપર્ક કરો."
+  },
+  "admission": {
+    "en": "For current UIT admission eligibility, application windows and required documents, use Karnavati University's official application page. Do not rely on outdated dates or unofficial fee details.",
+    "hi": "UIT में वर्तमान प्रवेश पात्रता, आवेदन अवधि और आवश्यक दस्तावेज़ों के लिए Karnavati University का आधिकारिक आवेदन पेज देखें। पुरानी तारीखों या अनौपचारिक फीस जानकारी पर भरोसा न करें।",
+    "gu": "UIT માં હાલની પ્રવેશ પાત્રતા, અરજી સમયગાળો અને જરૂરી દસ્તાવેજો માટે Karnavati University નું સત્તાવાર અરજી પેજ જુઓ. જૂની તારીખો અથવા બિનસત્તાવાર ફી માહિતી પર આધાર ન રાખો."
+  },
+  "fees": {
+    "en": "I can't confirm current tuition, payment deadlines or scholarship amounts. Please check the latest official fee notice or contact the university admissions/accounts office.",
+    "hi": "मैं वर्तमान ट्यूशन फीस, भुगतान की अंतिम तारीख या स्कॉलरशिप राशि की पुष्टि नहीं कर सकता। नवीनतम आधिकारिक फीस नोटिस देखें या विश्वविद्यालय के प्रवेश/लेखा कार्यालय से संपर्क करें।",
+    "gu": "હું હાલની ટ્યુશન ફી, ચુકવણીની છેલ્લી તારીખ અથવા સ્કોલરશિપની રકમની પુષ્ટિ કરી શકતો નથી. તાજેતરની સત્તાવાર ફી સૂચના જુઓ અથવા યુનિવર્સિટીની પ્રવેશ/એકાઉન્ટ્સ કચેરીનો સંપર્ક કરો."
+  },
+  "exams": {
+    "en": "I don't have live exam dates or results. Please check the official student portal and examination-cell notices for confirmed schedules, hall tickets and results.",
+    "hi": "मेरे पास लाइव परीक्षा तिथियाँ या परिणाम उपलब्ध नहीं हैं। पुष्ट शेड्यूल, हॉल टिकट और परिणामों के लिए आधिकारिक छात्र पोर्टल और परीक्षा विभाग की सूचनाएँ देखें।",
+    "gu": "મારી પાસે લાઈવ પરીક્ષા તારીખો અથવા પરિણામ ઉપલબ્ધ નથી. ખાતરીપૂર્વકના શેડ્યૂલ, હોલ ટિકિટ અને પરિણામ માટે સત્તાવાર વિદ્યાર્થી પોર્ટલ અને પરીક્ષા વિભાગની સૂચનાઓ જુઓ."
+  },
+  "attendance": {
+    "en": "Attendance requirements depend on the current university and programme rules. Please consult the latest student handbook or your department; I won't guess a minimum percentage.",
+    "hi": "उपस्थिति की आवश्यकताएँ विश्वविद्यालय और कार्यक्रम के वर्तमान नियमों पर निर्भर करती हैं। नवीनतम छात्र पुस्तिका या अपने विभाग से पुष्टि करें; मैं न्यूनतम प्रतिशत का अनुमान नहीं लगाऊँगा।",
+    "gu": "હાજરીની આવશ્યકતાઓ યુનિવર્સિટી અને પ્રોગ્રામના હાલના નિયમો પર આધારિત છે. તાજેતરની વિદ્યાર્થી હેન્ડબુક અથવા તમારા વિભાગ પાસેથી પુષ્ટિ કરો; હું લઘુત્તમ ટકાવારીનો અંદાજ નહીં આપું."
+  },
+  "learning_support": {
+    "en": "For academic help, start with your course faculty, academic mentor, department office or university library. Ask them about tutoring, study resources and mentoring support.",
+    "hi": "शैक्षणिक सहायता के लिए अपने विषय के शिक्षक, अकादमिक मेंटर, विभागीय कार्यालय या विश्वविद्यालय पुस्तकालय से संपर्क करें। ट्यूशन, अध्ययन सामग्री और मेंटरिंग के बारे में पूछें।",
+    "gu": "શૈક્ષણિક સહાય માટે તમારા વિષયના શિક્ષક, એકેડેમિક મેન્ટર, વિભાગની કચેરી અથવા યુનિવર્સિટી લાઇબ્રેરીનો સંપર્ક કરો. ટ્યુશન, અભ્યાસ સામગ્રી અને માર્ગદર્શન વિશે પૂછો."
+  },
+  "assignments": {
+    "en": "Check the assignment brief and your official learning-management system for the required format and due date. If you face a submission issue, contact the course instructor before the deadline.",
+    "hi": "आवश्यक प्रारूप और अंतिम तारीख के लिए असाइनमेंट निर्देश और आधिकारिक लर्निंग मैनेजमेंट सिस्टम देखें। सबमिशन में समस्या हो तो अंतिम तारीख से पहले शिक्षक से संपर्क करें।",
+    "gu": "જરૂરી ફોર્મેટ અને છેલ્લી તારીખ માટે અસાઇનમેન્ટ સૂચના અને સત્તાવાર લર્નિંગ મેનેજમેન્ટ સિસ્ટમ તપાસો. સબમિશનમાં સમસ્યા હોય તો છેલ્લી તારીખ પહેલાં શિક્ષકનો સંપર્ક કરો."
+  },
+  "contact_support": {
+    "en": "For official UIT assistance, use the university's contact page or the UIT contact details published there. Website: https://karnavatiuniversity.edu.in/contact-us/",
+    "hi": "आधिकारिक UIT सहायता के लिए विश्वविद्यालय का संपर्क पेज या वहाँ प्रकाशित UIT संपर्क विवरण देखें। वेबसाइट: https://karnavatiuniversity.edu.in/contact-us/",
+    "gu": "સત્તાવાર UIT સહાય માટે યુનિવર્સિટીના સંપર્ક પેજ અથવા ત્યાં પ્રકાશિત UIT સંપર્ક વિગતો જુઓ. વેબસાઇટ: https://karnavatiuniversity.edu.in/contact-us/"
+  },
+  "out_of_scope": {
+    "en": "I’m designed for UIT student-support questions, so I can’t help reliably with that topic. Try asking about programmes, admissions, fees, timetable, exams, attendance, assignments or learning support.",
+    "hi": "मैं UIT छात्र सहायता से जुड़े प्रश्नों के लिए बनाया गया हूँ, इसलिए इस विषय पर विश्वसनीय सहायता नहीं दे सकता। प्रोग्राम, प्रवेश, फीस, टाइमटेबल, परीक्षा, उपस्थिति, असाइनमेंट या पढ़ाई में सहायता के बारे में पूछें।",
+    "gu": "હું UIT વિદ્યાર્થી સહાય સંબંધિત પ્રશ્નો માટે બનાવાયો છું, તેથી આ વિષય પર વિશ્વસનીય મદદ આપી શકતો નથી. પ્રોગ્રામ, પ્રવેશ, ફી, ટાઈમટેબલ, પરીક્ષા, હાજરી, અસાઇનમેન્ટ અથવા અભ્યાસ સહાય વિશે પૂછો."
+  }
+}
